@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Amina 👋
 
-<!--
-**aminahelloworld/aminahelloworld** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Engineering student at **Vistula University** in Warsaw, specializing in **Big Data Management**.
 
-Here are some ideas to get you started:
+I'm interested in software development, data and IT support, and I enjoy figuring out how systems work.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠 Tech I work with
+**Languages:** C# · Java · SQL · Python · JavaScript · HTML/CSS
+**Tools:** Visual Studio · IntelliJ IDEA · SQL Server · Git & GitHub
+**Currently learning:** Big Data (HDFS, MapReduce, YARN) · Google IT Support Professional Certificate
+
+### 📂 Featured projects
+- **[Bank Management System](https://github.com/aminahelloworld/bank-management-system-csharp)**: desktop app in C# / Windows Forms (OOP, file I/O)
+- **[University Course Registration System](https://github.com/aminahelloworld/university-course-registration-sql)**: SQL Server database with views, stored procedures and triggers
+
+### 🔬 Research
+Student research on the consistency of small language model responses (Vistula University, 2026)
+
+### 🌍 Languages
+Kyrgyz · Russian · Turkish · English (C1) · Polish (A1+)
+
+### 📫 Contact
+[LinkedIn](https://www.linkedin.com/in/aminanurlanova)
