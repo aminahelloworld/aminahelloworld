@@ -1,6 +1,6 @@
 # Hi, I'm Amina 👋
 
-Computer Engineering student at **Vistula University** in Warsaw, specializing in **Big Data Management**.
+Computer Science student at **Vistula University** in Warsaw, specializing in **Big Data Management**.
 
 I'm interested in software development, data and IT support, and I enjoy figuring out how systems work.
 
